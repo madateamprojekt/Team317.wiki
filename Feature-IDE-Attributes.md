@@ -1,1 +1,1 @@
-# Welcome to the Team317 wiki!
+With this extension it is now possible to add attributes to a feature. Each Attribute can have a **name, type, value,** and a **unit**. 
