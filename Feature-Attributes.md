@@ -8,7 +8,7 @@ In the following tableview you can add, edit or remove attributes from the featu
 ### Add Attributes:
 To add an attribute click on "add attribute". In the following dialog you can now define the attributes. Make sure that you define at least a name, type and a value. **Recursive** and **configurable** are set on `false` by default.
 
-### Delete Attributes:
+### Remove Attributes:
 Delete an attribute simply by clicking on an attribute and then pressing the delete button. Note that deleting a recursive attribute, all inherited attributes will be also deleted.
 
 ### Edit Attributes:
