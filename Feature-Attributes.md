@@ -11,6 +11,7 @@ To add an attribute click on "add attribute". In the following dialog you can no
 ### Delete Attributes:
 Delete an attribute simply by clicking on an attribute and then pressing the delete button. Note that deleting a recursive attribute, all inherited attributes will be also deleted.
 
-### Change Attributes:
-Double-click on an attribute to directly make changes in line. 
+### Edit Attributes:
+Double-click on an attribute to directly make changes in line.
+![](https://user-images.githubusercontent.com/32126687/31432658-61ffb822-ae77-11e7-8fbb-5f36fb99dad5.png) 
 
