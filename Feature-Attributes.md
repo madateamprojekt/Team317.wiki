@@ -3,14 +3,14 @@ To create an attribute, right-click anywhere on a free space in the feature mode
 ![](https://user-images.githubusercontent.com/32126687/31428620-b3e1f120-ae6b-11e7-88ac-5bf5f342c9b3.png)
 
 In the following tableview you can add, edit or remove attributes from the features:
-![](https://user-images.githubusercontent.com/32126687/31431551-5fdc4022-ae74-11e7-8e05-3a379c1005c3.png)
+![](https://user-images.githubusercontent.com/32126687/31432261-6dfd8da8-ae76-11e7-9071-d817293baba2.png)
 
 ### Add Attributes:
 To add an attribute click on "add attribute". In the following dialog you can now define the attributes. Make sure that you define at least a name, type and a value. **Recursive** and **configurable** are set on `false` by default.
 
 ### Delete Attributes:
-Delete an attribute simply by clicking on an attribute and then pressing the delete button.
+Delete an attribute simply by clicking on an attribute and then pressing the delete button. Note that deleting a recursive attribute, all inherited attributes will be also deleted.
 
 ### Change Attributes:
-To change an attribute you have to double-click on an attribute. You can now edit the whole attribute.
+Double-click on an attribute to directly make changes in line. 
 
