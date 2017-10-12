@@ -14,4 +14,5 @@ Delete an attribute by clicking on an attribute and then pressing the delete but
 ### Edit Attributes:
 Double-click on an attribute to directly make changes in line.
 ![](https://user-images.githubusercontent.com/32126687/31432658-61ffb822-ae77-11e7-8fbb-5f36fb99dad5.png) 
+In inherited attributes you can only change the vlaue. If you change anything in the parent attribute, these chages are automatically applied to the children.
 
