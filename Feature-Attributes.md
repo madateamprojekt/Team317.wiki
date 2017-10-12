@@ -6,7 +6,7 @@ In the following treetable you can add, edit or remove attributes from the featu
 ![](https://user-images.githubusercontent.com/32126687/31432370-c420952c-ae76-11e7-8197-efcb5012bc8e.png)
 
 ### Add Attributes:
-To add an attribute click on "Add Attribute". In the following dialogue you can now define the attributes. Make sure that you define at least a name, type and a value. **Recursive** and **configurable** are set on `false` by default.
+To add an attribute click on "Add Attribute". In the following dialogue you can now define the attributes. Each attribute has six characteristics. Make sure that you define at least a name, type and a value. **Recursive** and **configurable** are set on `false` by default.
 
 ### Remove Attributes:
 Delete an attribute by clicking on an attribute and then pressing the delete button. Note that deleting a recursive attribute, all inherited attributes will be also deleted.
