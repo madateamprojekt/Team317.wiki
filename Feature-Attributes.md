@@ -13,6 +13,7 @@ To add an attribute click on "Add Attribute". In the following dialogue you can 
 Each attribute has six characteristics. Make sure that you define at least a name, type and a value. **Recursive** and **configurable** are set on `false` by default. Click on "Add" to submit your attribute to the feature model.
 ![](https://user-images.githubusercontent.com/32126687/31492038-aab734dc-af49-11e7-9191-c0b2e5ffa826.png)
 
+
 ### Add recursive Attributes:
 If all subfeatures should inherit an attribute set **recursive** on `true`.
 ![](https://user-images.githubusercontent.com/32126687/31492585-0b6f3e12-af4c-11e7-988e-8428ef812860.png)
