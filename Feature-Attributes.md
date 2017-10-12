@@ -2,14 +2,14 @@ To add attributes to the feature model, right-click anywhere on a free space in 
 ![](https://user-images.githubusercontent.com/32126687/31428620-b3e1f120-ae6b-11e7-88ac-5bf5f342c9b3.png)
 Each Attribute can have a **name, type, value,** and a **unit**. **Type** is limited to the types `long, boolean, String` and `double`. The attributes can also have the boolean values **recursive** and **configurable**. If **recursvie** is set to `true`, all subfeatures will adopt this attribute. In inherited attributes you can only edit the **value**. If **configurable** is set to `false` you cannot change the attribute at all. 
 
-In the following tableview you can add, edit or remove attributes from the features:
+In the following treetable you can add, edit or remove attributes from the features:
 ![](https://user-images.githubusercontent.com/32126687/31432370-c420952c-ae76-11e7-8197-efcb5012bc8e.png)
 
 ### Add Attributes:
-To add an attribute click on "add attribute". In the following dialog you can now define the attributes. Make sure that you define at least a name, type and a value. **Recursive** and **configurable** are set on `false` by default.
+To add an attribute click on "Add Attribute". In the following dialogue you can now define the attributes. Make sure that you define at least a name, type and a value. **Recursive** and **configurable** are set on `false` by default.
 
 ### Remove Attributes:
-Delete an attribute simply by clicking on an attribute and then pressing the delete button. Note that deleting a recursive attribute, all inherited attributes will be also deleted.
+Delete an attribute by clicking on an attribute and then pressing the delete button. Note that deleting a recursive attribute, all inherited attributes will be also deleted.
 
 ### Edit Attributes:
 Double-click on an attribute to directly make changes in line.
