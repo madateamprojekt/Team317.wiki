@@ -16,6 +16,7 @@ Each attribute has six characteristics. Make sure that you define at least a nam
 ### Add recursive Attributes:
 If all subfeatures should inherit an attribute set **recursive** on `true`.
 ![](https://user-images.githubusercontent.com/32126687/31492585-0b6f3e12-af4c-11e7-988e-8428ef812860.png)
+![](https://user-images.githubusercontent.com/32126687/31492828-fe2645ce-af4c-11e7-80ad-d177ea3a8fbf.png)
 
 ### Remove Attributes:
 Delete an attribute by clicking on an attribute and then pressing the delete button. Note that deleting a recursive attribute, all inherited attributes will be also deleted.
