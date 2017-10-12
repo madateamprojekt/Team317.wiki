@@ -10,7 +10,8 @@ To add an attribute click on "Add Attribute". In the following dialogue you can 
 
 ![](https://user-images.githubusercontent.com/32126687/31491833-f4e13540-af48-11e7-8a6d-35033b94c9e8.png)
 
-Each attribute has six characteristics. Make sure that you define at least a name, type and a value. **Recursive** and **configurable** are set on `false` by default.
+Each attribute has six characteristics. Make sure that you define at least a name, type and a value. **Recursive** and **configurable** are set on `false` by default. Click on "Add" to submit your attribute to the feature model.
+![](https://user-images.githubusercontent.com/32126687/31492038-aab734dc-af49-11e7-9191-c0b2e5ffa826.png)
 
 ### Remove Attributes:
 Delete an attribute by clicking on an attribute and then pressing the delete button. Note that deleting a recursive attribute, all inherited attributes will be also deleted.
